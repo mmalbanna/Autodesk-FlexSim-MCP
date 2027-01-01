@@ -17,14 +17,14 @@
     "pack": "npm run build && node scripts/prepare-bundle.mjs && mcpb validate bundle/manifest.json && mcpb pack bundle dist/flexsim-mcp.mcpb"
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "^2.4.0",
+    "@modelcontextprotocol/server": "^2.6.0",
     "zod": "^4.2.0"
   },
   "devDependencies": {
     "@anthropic-ai/mcpb": "^2.1.2",
-    "@modelcontextprotocol/client": "^2.4.0",
-    "@types/node": "^22.0.0",
-    "esbuild": "^0.25.0",
-    "typescript": "^5.6.0"
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2"
   }
 }
